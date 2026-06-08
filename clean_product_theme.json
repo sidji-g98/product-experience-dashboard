@@ -1,0 +1,15 @@
+{
+  "name": "Clean Product Dashboard",
+  "dataColors": ["#2563EB", "#16A34A", "#DC2626", "#9CA3AF", "#0EA5E9", "#7C3AED", "#F59E0B", "#475569"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#2563EB",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "fontColor": { "solid": { "color": "#1F2937" } }, "fontSize": 12 }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    }
+  }
+}

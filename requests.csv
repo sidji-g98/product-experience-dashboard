@@ -1,0 +1,28 @@
+review_id,date,request
+3948,2025-01-11,"{'feature': 'sound', 'attribute': 'max volume', 'sentiment': 'positive'}"
+2885,2025-02-03,"{'feature': 'connectivity', 'attribute': 'multipoint pairing', 'sentiment': 'positive'}"
+1217,2025-02-16,"{'feature': 'connectivity', 'attribute': 'multipoint pairing', 'sentiment': 'positive'}"
+1536,2025-02-22,"{'feature': 'connectivity', 'attribute': 'microphone', 'sentiment': 'positive'}"
+3519,2025-02-23,"{'feature': 'connectivity', 'attribute': 'microphone', 'sentiment': 'positive'}"
+4132,2025-03-10,"{'feature': 'connectivity', 'attribute': 'multipoint pairing', 'sentiment': 'positive'}"
+3271,2025-03-15,microphone
+1439,2025-04-02,microphone
+3544,2025-04-20,microphone
+2032,2025-04-28,sound
+2757,2025-05-12,microphone
+3167,2025-05-15,sound
+4594,2025-05-29,"[{'feature': 'connectivity', 'sentiment': 'multipoint pairing'}]"
+1089,2025-07-03,"[{'feature': 'microphone', 'sentiment': 'calls'}]"
+3086,2025-07-19,"[{'feature': 'microphone', 'sentiment': 'calls'}]"
+2718,2025-07-21,"[{'feature': 'sound', 'sentiment': 'volume'}]"
+2766,2025-09-23,"{'feature': 'sound', 'request_type': 'max volume'}"
+1460,2025-10-08,"{'feature': 'connectivity', 'request_type': 'multipoint pairing'}"
+3057,2025-10-12,"{'feature': 'build', 'request_type': 'smaller case'}"
+4397,2025-10-15,"{'feature': 'build', 'request_type': 'smaller case'}"
+3133,2025-10-18,multipoint pairing
+2478,2025-10-24,multipoint pairing
+1752,2025-11-08,smaller case
+3034,2025-12-11,louder max volume
+3574,2025-12-13,smaller case
+4272,2025-12-14,multipoint pairing
+4152,2025-12-30,smaller case
